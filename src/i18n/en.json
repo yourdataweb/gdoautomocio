@@ -1,0 +1,211 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Taller mecànic · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The shop",
+    "s2": "What you'll find",
+    "s3": "How to buy",
+    "s4": "Behind the counter",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Indústria, 5, nau A · Vilanova i la Geltrú",
+    "title": "Taller mecànic a Vilanova",
+    "subtitle": "General mechanics, diagnostics and big jobs, explained in language you understand. You are told what is wrong and what it costs before anything is touched.",
+    "ctaPrimary": "Call the shop",
+    "ctaSecondary": "Get directions",
+    "fact1": "General mechanics and diagnostics",
+    "fact2": "Major repairs",
+    "fact3": "Quote up front",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Inside the car workshop, with the car on the lift",
+    "photoCredit": "Photo",
+    "headline": "A car workshop in Vilanova"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "A workshop that explains before it invoices",
+    "lead": "GDO Automoció is a car workshop on Carrer de la Indústria in Vilanova. It handles general mechanics, diagnostics and major repairs.",
+    "body1": "The worst part of a garage is not understanding the bill. Here the car is looked at, the fault is named and the options are laid out, with the cost before work starts. If a repair is not worth it given the value of the car, that is said too.",
+    "body2": "Clients highlight the clarity and the willingness to take on jobs other garages avoid: engine swaps, difficult diagnostics and repairs that leave the car feeling new.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de la Indústria",
+    "fact2Label": "Feines",
+    "fact2Value": "Mecànica general",
+    "fact3Label": "Pressupost",
+    "fact3Value": "Sempre previ",
+    "fact4Label": "Diagnosi",
+    "fact4Value": "Electrònica"
+  },
+  "features": {
+    "eyebrow": "What you'll find",
+    "title": "What happens in the workshop",
+    "lead": "From servicing to an engine swap. Mechanical work with electronic diagnostics.",
+    "items": {
+      "p1": {
+        "title": "Servicing",
+        "text": "Oil, filters, brakes and inspections, with what is due at each mileage."
+      },
+      "p2": {
+        "title": "Diagnostics",
+        "text": "Reading the ECU to find what is actually wrong, not what it looks like."
+      },
+      "p3": {
+        "title": "Timing belt",
+        "text": "Belt or chain, before it turns into a serious failure."
+      },
+      "p4": {
+        "title": "Clutch and transmission",
+        "text": "When the car slips or the gears are hard to engage."
+      },
+      "p5": {
+        "title": "Engine swap",
+        "text": "For serious failures, with the engine checked before it goes in."
+      },
+      "p6": {
+        "title": "Pre-MOT",
+        "text": "A check beforehand so you do not have to come back after the test."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How to buy",
+    "title": "How leaving the car works",
+    "lead": "Look, quote, do. This is the usual path.",
+    "note": "If it is urgent, call first: you can be told whether there is time and whether a tow truck is needed.",
+    "items": {
+      "s1": {
+        "title": "You explain the symptom",
+        "text": "A noise, a dashboard light or odd behaviour: that is where it starts."
+      },
+      "s2": {
+        "title": "It is diagnosed",
+        "text": "The car is examined and the ECU read if needed."
+      },
+      "s3": {
+        "title": "You get a quote",
+        "text": "What needs doing, with what parts, and what it costs."
+      },
+      "s4": {
+        "title": "It is repaired",
+        "text": "With your approval first, and an explanation of the work done."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Behind the counter",
+    "title": "Diagnostics save money",
+    "text": "A car fixed in time lasts longer and costs less. Preventive maintenance is cheaper than repair, which is why we look at what will fail before it fails.",
+    "note": "If the car is making an odd noise, do not wait for it to become a big repair: bring it in to be looked at.",
+    "chip1": "Servicing",
+    "chip2": "Diagnostics",
+    "chip3": "Timing",
+    "chip4": "Engine"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "I have had my BMW fixed here twice in the last two weeks. I have never had better service anywhere, and I have lived in many countries around the world.",
+        "author": "Henrik Wilenius",
+        "meta": "6 years ago",
+        "stars": 5
+      },
+      "r2": {
+        "text": "I am really happy with this garage. They did an engine swap and everything that goes with it, and the car is fantastic, it runs like new. Rubén was very clear and friendly from the start.",
+        "author": "Ita Ruiz",
+        "meta": "7 months ago",
+        "stars": 5
+      },
+      "r3": {
+        "text": "A workshop where they tell you what is wrong with the car and what it will cost before starting. Good work and clear service.",
+        "author": "Google customer",
+        "meta": "a year ago",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Drop by or call",
+    "lead": "For a breakdown, the phone is fastest. For servicing, a time can be booked and the car left.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the shop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the shop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Car workshop on Carrer de la Indústria, Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "GDO Automoció · Taller mecànic a Vilanova · Vilanova i la Geltrú",
+    "description": "Taller mecànic al Carrer de la Indústria, 5, nau A, Vilanova i la Geltrú. Mecànica general, canvi de motor i diagnosi, amb pressupost previ.",
+    "ogAlt": "GDO Automoció, taller mecànic a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Car workshop · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "We built it for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "That is €10 a month, all included.",
+    "features": [
+      "Three languages: Catalan, Spanish and English",
+      "Ready for Google and for AI assistants",
+      "Your real Google reviews, already in place",
+      "Built for phone, tablet and desktop"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
+    "termsLabel": "Terms",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
