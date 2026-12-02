@@ -1,213 +1,212 @@
 {
- "lang": "es",
- "locale": "es_ES",
- "ogLocale": "es_ES",
- "pathPrefix": "../",
- "countryName": "España",
- "brand_sub": "Taller mecànic · Vilanova i la Geltrú",
- "nav": {
-  "s1": "La tienda",
-  "s2": "Qué encontrarás",
-  "s3": "Cómo comprar",
-  "s4": "Detrás del mostrador",
-  "s5": "Opiniones",
-  "contact": "Contacto",
-  "skip": "Ve al contenido principal",
-  "label": "Navegación principal"
- },
- "hero": {
-  "eyebrow": "Carrer de la Indústria, 5, nau A · Vilanova i la Geltrú",
-  "title": "Taller mecànic a Vilanova",
-  "subtitle": "Mecánica general, diagnosis y trabajos grandes, explicados en un lenguaje que se entiende. Se dice qué tiene el coche y cuánto costará antes de tocarlo.",
-  "ctaPrimary": "Llamar a la tienda",
-  "ctaSecondary": "Cómo llegar",
-  "fact1": "Mecánica general y diagnosis",
-  "fact2": "Reparaciones grandes",
-  "fact3": "Presupuesto previo",
-  "viewOnGoogle": "Ver la ficha en Google",
-  "photoAlt": "Interior del taller mecánico, con el coche elevado",
-  "photoCredit": "Foto",
-  "headline": "Taller mecánico en Vilanova"
- },
- "about": {
-  "eyebrow": "La tienda",
-  "title": "Un taller que explica qué pasa antes de facturar",
-  "lead": "GDO Automoció es un taller mecánico en la calle de la Indústria, en Vilanova. Trabaja mecánica general, diagnosis y reparaciones grandes.",
-  "body1": "Lo peor de un taller es no entender el presupuesto. Aquí se mira el coche, se dice qué tiene y qué se puede hacer, con el coste antes de empezar. Si una reparación no merece la pena por el valor del vehículo, también se dice.",
-  "body2": "Los clientes destacan la claridad y la capacidad de hacer trabajos que otros talleres no quieren tocar: cambios de motor, diagnosis difícil y reparaciones que dejan el coche como nuevo.",
-  "fact1Label": "On som",
-  "fact1Value": "Carrer de la Indústria",
-  "fact2Label": "Feines",
-  "fact2Value": "Mecànica general",
-  "fact3Label": "Pressupost",
-  "fact3Value": "Sempre previ",
-  "fact4Label": "Diagnosi",
-  "fact4Value": "Electrònica"
- },
- "features": {
-  "eyebrow": "Qué encontrarás",
-  "title": "Qué se hace en el taller",
-  "lead": "Desde un mantenimiento hasta un cambio de motor. Trabajos de mecánica con diagnosis electrónica.",
-  "items": {
-   "p1": {
-    "title": "Mantenimiento",
-    "text": "Aceite, filtros, frenos y revisiones, con lo que toca a cada kilometraje."
-   },
-   "p2": {
-    "title": "Diagnosis",
-    "text": "Lectura de centralita para encontrar lo que falla de verdad, no lo que parece."
-   },
-   "p3": {
-    "title": "Distribución",
-    "text": "Correa o cadena, antes de que se convierta en una avería grave."
-   },
-   "p4": {
-    "title": "Embrague y transmisión",
-    "text": "Cuando el coche patina o las marchas cuesta entrar."
-   },
-   "p5": {
-    "title": "Cambio de motor",
-    "text": "Para averías graves, con el motor revisado antes de montarlo."
-   },
-   "p6": {
-    "title": "Pre-ITV",
-    "text": "Revisión previa para no tener que volver después de la inspección."
-   }
+  "lang": "es",
+  "locale": "es_ES",
+  "ogLocale": "es_ES",
+  "pathPrefix": "../",
+  "countryName": "España",
+  "brand_sub": "Taller mecànic · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "La tienda",
+    "s2": "Qué encontrarás",
+    "s3": "Cómo comprar",
+    "s4": "Detrás del mostrador",
+    "s5": "Opiniones",
+    "contact": "Contacto",
+    "skip": "Ve al contenido principal",
+    "label": "Navegación principal"
+  },
+  "hero": {
+    "eyebrow": "Carrer de la Indústria, 5, nau A · Vilanova i la Geltrú",
+    "title": "Taller mecànic a Vilanova",
+    "subtitle": "Mecánica general, diagnosis y trabajos grandes, explicados en un lenguaje que se entiende. Se dice qué tiene el coche y cuánto costará antes de tocarlo.",
+    "ctaPrimary": "Llamar a la tienda",
+    "ctaSecondary": "Cómo llegar",
+    "fact1": "Mecánica general y diagnosis",
+    "fact2": "Reparaciones grandes",
+    "fact3": "Presupuesto previo",
+    "viewOnGoogle": "Ver la ficha en Google",
+    "photoAlt": "Interior del taller mecánico, con el coche elevado",
+    "photoCredit": "Foto",
+    "headline": "Taller mecánico en Vilanova"
+  },
+  "about": {
+    "eyebrow": "La tienda",
+    "title": "Un taller que explica qué pasa antes de facturar",
+    "lead": "GDO Automoció es un taller mecánico en la calle de la Indústria, en Vilanova. Trabaja mecánica general, diagnosis y reparaciones grandes.",
+    "body1": "Lo peor de un taller es no entender el presupuesto. Aquí se mira el coche, se dice qué tiene y qué se puede hacer, con el coste antes de empezar. Si una reparación no merece la pena por el valor del vehículo, también se dice.",
+    "body2": "Los clientes destacan la claridad y la capacidad de hacer trabajos que otros talleres no quieren tocar: cambios de motor, diagnosis difícil y reparaciones que dejan el coche como nuevo.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer de la Indústria",
+    "fact2Label": "Feines",
+    "fact2Value": "Mecànica general",
+    "fact3Label": "Pressupost",
+    "fact3Value": "Sempre previ",
+    "fact4Label": "Diagnosi",
+    "fact4Value": "Electrònica"
+  },
+  "features": {
+    "eyebrow": "Qué encontrarás",
+    "title": "Qué se hace en el taller",
+    "lead": "Desde un mantenimiento hasta un cambio de motor. Trabajos de mecánica con diagnosis electrónica.",
+    "items": {
+      "p1": {
+        "title": "Mantenimiento",
+        "text": "Aceite, filtros, frenos y revisiones, con lo que toca a cada kilometraje."
+      },
+      "p2": {
+        "title": "Diagnosis",
+        "text": "Lectura de centralita para encontrar lo que falla de verdad, no lo que parece."
+      },
+      "p3": {
+        "title": "Distribución",
+        "text": "Correa o cadena, antes de que se convierta en una avería grave."
+      },
+      "p4": {
+        "title": "Embrague y transmisión",
+        "text": "Cuando el coche patina o las marchas cuesta entrar."
+      },
+      "p5": {
+        "title": "Cambio de motor",
+        "text": "Para averías graves, con el motor revisado antes de montarlo."
+      },
+      "p6": {
+        "title": "Pre-ITV",
+        "text": "Revisión previa para no tener que volver después de la inspección."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Cómo comprar",
+    "title": "Cómo funciona dejar el coche",
+    "lead": "Se mira, se presupuesta y se hace. Este es el camino habitual.",
+    "note": "Si es una urgencia, llama antes: se puede decir si hay tiempo y si hace falta grúa.",
+    "items": {
+      "s1": {
+        "title": "Explicas qué pasa",
+        "text": "Ruido, luz en el cuadro o comportamiento extraño: con eso se empieza."
+      },
+      "s2": {
+        "title": "Se diagnostica",
+        "text": "Se mira el coche y se lee la centralita si hace falta."
+      },
+      "s3": {
+        "title": "Se presupuesta",
+        "text": "Qué hay que hacer, con qué material y cuánto costará."
+      },
+      "s4": {
+        "title": "Se repara",
+        "text": "Con la aprobación previa y una explicación de lo que se ha hecho."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Detrás del mostrador",
+    "title": "La diagnosis ahorra dinero",
+    "text": "Un coche que se arregla a tiempo dura más y gasta menos. El mantenimiento preventivo es más barato que la reparación, y por eso se mira lo que fallará antes de que falle.",
+    "note": "Si el coche hace un ruido extraño, no esperes a que se convierta en una reparación grande: llévalo a mirar.",
+    "chip1": "Mantenimiento",
+    "chip2": "Diagnosis",
+    "chip3": "Distribución",
+    "chip4": "Motor"
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Lo que dicen los clientes",
+    "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
+    "starsLabel": "{n} de 5 estrellas",
+    "reviewsWord": "opiniones",
+    "onGoogle": "en Google",
+    "readAll": "Leer todas las opiniones",
+    "items": {
+      "r1": {
+        "text": "He traído el BMW aquí dos veces en las últimas dos semanas. Nunca había recibido un servicio mejor en ningún sitio, y he vivido en muchos países.",
+        "author": "Henrik Wilenius",
+        "meta": "Hace 6 años",
+        "stars": 5
+      },
+      "r2": {
+        "text": "Estoy muy contento con este taller. Me hicieron un cambio de motor y todo lo que conlleva, y el coche va fantástico, como nuevo. Rubén fue muy claro y amable desde el primer momento.",
+        "author": "Ita Ruiz",
+        "meta": "Hace 7 meses",
+        "stars": 5
+      },
+      "r3": {
+        "text": "Un taller donde te explican qué tiene el coche y cuánto costará antes de empezar. Trabajo bien hecho y trato claro.",
+        "author": "Cliente de Google",
+        "meta": "Hace un año",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Pasa por la tienda o llama",
+    "lead": "Para una avería, el teléfono es lo más rápido. Para un mantenimiento, se puede pedir hora y dejar el coche.",
+    "addressLabel": "Dirección",
+    "phoneNote": "Llamada directa a la tienda.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Ficha en Google",
+    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+    "mapLoad": "Cargar el mapa",
+    "mapTitle": "Mapa con la ubicación de la tienda",
+    "ctaCall": "Llamar a la tienda",
+    "ctaDirections": "Indicaciones",
+    "whatsappCta": "Escribir por WhatsApp"
+  },
+  "footer": {
+    "tagline": "Taller mecánico en la calle de la Indústria, Vilanova i la Geltrú.",
+    "navTitle": "Secciones",
+    "contactTitle": "Contacto",
+    "legalTitle": "Información",
+    "siteLink": "Ficha en Google",
+    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+  },
+  "meta": {
+    "title": "GDO Automoció · Taller mecànic a Vilanova · Vilanova i la Geltrú",
+    "description": "Taller mecànic al Carrer de la Indústria, 5, nau A, Vilanova i la Geltrú. Mecànica general, canvi de motor i diagnosi, amb pressupost previ.",
+    "ogAlt": "GDO Automoció, taller mecànic a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Taller mecánico · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Aceptar",
+    "reject": "Solo esenciales",
+    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+  },
+  "a11y": {
+    "langSwitch": "Cambio de idioma",
+    "menuToggle": "Abre el menú"
+  },
+  "offer": {
+    "kicker": "La hemos hecho a medida para tu negocio",
+    "title": "Solo tienes que decidir si la quieres.",
+    "lead": "",
+    "priceWasLabel": "Hacerla desde cero",
+    "priceWas": "800 – 1.800 € + mantenimiento",
+    "priceNowLabel": "Con nosotros",
+    "priceNow": "120 €",
+    "priceNowNote": "al año + IVA",
+    "priceEquiv": "",
+    "features": [
+      "Subdominio y hosting incluido",
+      "En catalán, castellano e inglés",
+      "Diseñado para móvil, tableta y ordenador",
+      "Con una selección de las mejores reseñas de tus clientes en Google"
+    ],
+    "until": "En línea hasta el",
+    "days": "Quedan {n} días",
+    "cta": "Me la quedo",
+    "ctaPhone": "Llama y quédate con ella",
+    "ctaMail": "Escríbenos y quédate con ella",
+    "contact": "Habla con alguien del equipo",
+    "call": "Llámanos",
+    "close": "Cerrar",
+    "pill": "¿Qué pasa con esta web?",
+    "foot": "{terms}",
+    "termsLabel": "Condiciones",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Tu web por"
   }
- },
- "menu": {
-  "eyebrow": "Cómo comprar",
-  "title": "Cómo funciona dejar el coche",
-  "lead": "Se mira, se presupuesta y se hace. Este es el camino habitual.",
-  "note": "Si es una urgencia, llama antes: se puede decir si hay tiempo y si hace falta grúa.",
-  "items": {
-   "s1": {
-    "title": "Explicas qué pasa",
-    "text": "Ruido, luz en el cuadro o comportamiento extraño: con eso se empieza."
-   },
-   "s2": {
-    "title": "Se diagnostica",
-    "text": "Se mira el coche y se lee la centralita si hace falta."
-   },
-   "s3": {
-    "title": "Se presupuesta",
-    "text": "Qué hay que hacer, con qué material y cuánto costará."
-   },
-   "s4": {
-    "title": "Se repara",
-    "text": "Con la aprobación previa y una explicación de lo que se ha hecho."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Detrás del mostrador",
-  "title": "La diagnosis ahorra dinero",
-  "text": "Un coche que se arregla a tiempo dura más y gasta menos. El mantenimiento preventivo es más barato que la reparación, y por eso se mira lo que fallará antes de que falle.",
-  "note": "Si el coche hace un ruido extraño, no esperes a que se convierta en una reparación grande: llévalo a mirar.",
-  "chip1": "Mantenimiento",
-  "chip2": "Diagnosis",
-  "chip3": "Distribución",
-  "chip4": "Motor"
- },
- "reviews": {
-  "eyebrow": "Opiniones",
-  "title": "Lo que dicen los clientes",
-  "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
-  "starsLabel": "{n} de 5 estrellas",
-  "reviewsWord": "opiniones",
-  "onGoogle": "en Google",
-  "readAll": "Leer todas las opiniones",
-  "items": {
-   "r1": {
-    "text": "He traído el BMW aquí dos veces en las últimas dos semanas. Nunca había recibido un servicio mejor en ningún sitio, y he vivido en muchos países.",
-    "author": "Henrik Wilenius",
-    "meta": "Hace 6 años",
-    "stars": 5
-   },
-   "r2": {
-    "text": "Estoy muy contento con este taller. Me hicieron un cambio de motor y todo lo que conlleva, y el coche va fantástico, como nuevo. Rubén fue muy claro y amable desde el primer momento.",
-    "author": "Ita Ruiz",
-    "meta": "Hace 7 meses",
-    "stars": 5
-   },
-   "r3": {
-    "text": "Un taller donde te explican qué tiene el coche y cuánto costará antes de empezar. Trabajo bien hecho y trato claro.",
-    "author": "Cliente de Google",
-    "meta": "Hace un año",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contacto",
-  "title": "Pasa por la tienda o llama",
-  "lead": "Para una avería, el teléfono es lo más rápido. Para un mantenimiento, se puede pedir hora y dejar el coche.",
-  "addressLabel": "Dirección",
-  "phoneNote": "Llamada directa a la tienda.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Ficha en Google",
-  "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
-  "mapLoad": "Cargar el mapa",
-  "mapTitle": "Mapa con la ubicación de la tienda",
-  "ctaCall": "Llamar a la tienda",
-  "ctaDirections": "Indicaciones",
-  "whatsappCta": "Escribir por WhatsApp"
- },
- "footer": {
-  "tagline": "Taller mecánico en la calle de la Indústria, Vilanova i la Geltrú.",
-  "navTitle": "Secciones",
-  "contactTitle": "Contacto",
-  "legalTitle": "Información",
-  "siteLink": "Ficha en Google",
-  "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
- },
- "meta": {
-  "title": "GDO Automoció · Taller mecànic a Vilanova · Vilanova i la Geltrú",
-  "description": "Taller mecànic al Carrer de la Indústria, 5, nau A, Vilanova i la Geltrú. Mecànica general, canvi de motor i diagnosi, amb pressupost previ.",
-  "ogAlt": "GDO Automoció, taller mecànic a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Taller mecánico · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Aceptar",
-  "reject": "Solo esenciales",
-  "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
- },
- "a11y": {
-  "langSwitch": "Cambio de idioma",
-  "menuToggle": "Abre el menú"
- },
- "offer": {
-  "kicker": "La hemos hecho a medida para tu negocio",
-  "title": "Solo tienes que decidir si la quieres.",
-  "lead": "",
-  "priceWasLabel": "Hacerla desde cero",
-  "priceWas": "800 – 1.800 € + mantenimiento",
-  "priceNowLabel": "Con nosotros",
-  "priceNow": "120 €",
-  "priceNowNote": "al año + IVA",
-  "priceEquiv": "Son 10 € al mes, todo incluido.",
-  "features": [
-   "Tu dirección, tu teléfono y tu horario, tal como son",
-   "Tus opiniones de Google, sin inventar ninguna",
-   "En catalán, castellano e inglés",
-   "Subdominio y hosting incluido",
-   "Diseñado para móvil, tableta y ordenador"
-  ],
-  "until": "En línea hasta el",
-  "days": "Quedan {n} días",
-  "cta": "Me la quedo",
-  "ctaPhone": "Llama y quédate con ella",
-  "ctaMail": "Escríbenos y quédate con ella",
-  "contact": "Habla con alguien del equipo",
-  "call": "Llámanos",
-  "close": "Cerrar",
-  "pill": "¿Qué pasa con esta web?",
-  "foot": "{terms}",
-  "termsLabel": "Condiciones",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Tu web por"
- }
 }
