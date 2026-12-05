@@ -48,11 +48,11 @@ Es mira, es pressuposta i es fa. Aquest és el camí habitual.
 
 ## Languages
 
-- [Català](https://gdoautomocio.vilanovailageltru.info/) — default
-- [Español](https://gdoautomocio.vilanovailageltru.info/es/)
-- [English](https://gdoautomocio.vilanovailageltru.info/en/)
+- [Català](https://gdo-automocio-taller-mecanico-en-vilanova-i-la-geltru.vilanovailageltru.info/) — default
+- [Español](https://gdo-automocio-taller-mecanico-en-vilanova-i-la-geltru.vilanovailageltru.info/es/)
+- [English](https://gdo-automocio-taller-mecanico-en-vilanova-i-la-geltru.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://gdoautomocio.vilanovailageltru.info
-- Sitemap: https://gdoautomocio.vilanovailageltru.info/sitemap.xml
+- Home: https://gdo-automocio-taller-mecanico-en-vilanova-i-la-geltru.vilanovailageltru.info
+- Sitemap: https://gdo-automocio-taller-mecanico-en-vilanova-i-la-geltru.vilanovailageltru.info/sitemap.xml

@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Taller mecànic · Vilanova i la Geltrú",
+  "brand_sub": "Car workshop · Vilanova i la Geltrú",
   "nav": {
     "s1": "The shop",
     "s2": "What you'll find",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "eyebrow": "Carrer de la Indústria, 5, nau A · Vilanova i la Geltrú",
-    "title": "Taller mecànic a Vilanova",
+    "title": "Car workshop in Vilanova",
     "subtitle": "General mechanics, diagnostics and big jobs, explained in language you understand. You are told what is wrong and what it costs before anything is touched.",
     "ctaPrimary": "Call the shop",
     "ctaSecondary": "Get directions",
@@ -35,14 +35,14 @@
     "lead": "GDO Automoció is a car workshop on Carrer de la Indústria in Vilanova. It handles general mechanics, diagnostics and major repairs.",
     "body1": "The worst part of a garage is not understanding the bill. Here the car is looked at, the fault is named and the options are laid out, with the cost before work starts. If a repair is not worth it given the value of the car, that is said too.",
     "body2": "Clients highlight the clarity and the willingness to take on jobs other garages avoid: engine swaps, difficult diagnostics and repairs that leave the car feeling new.",
-    "fact1Label": "On som",
+    "fact1Label": "Where we are",
     "fact1Value": "Carrer de la Indústria",
-    "fact2Label": "Feines",
-    "fact2Value": "Mecànica general",
-    "fact3Label": "Pressupost",
-    "fact3Value": "Sempre previ",
-    "fact4Label": "Diagnosi",
-    "fact4Value": "Electrònica",
+    "fact2Label": "Jobs",
+    "fact2Value": "General mechanics",
+    "fact3Label": "Quote",
+    "fact3Value": "Always in advance",
+    "fact4Label": "Diagnostics",
+    "fact4Value": "Electronics",
     "illustrationAlt": "Illustration of a workshop with a bench, tools and a toolbox"
   },
   "features": {
@@ -163,9 +163,9 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "GDO Automoció · Taller mecànic a Vilanova · Vilanova i la Geltrú",
-    "description": "Taller mecànic al Carrer de la Indústria, 5, nau A, Vilanova i la Geltrú. Mecànica general, canvi de motor i diagnosi, amb pressupost previ.",
-    "ogAlt": "GDO Automoció, taller mecànic a Vilanova i la Geltrú"
+    "title": "GDO Automoció · Car workshop in Vilanova · Vilanova i la Geltrú",
+    "description": "Car workshop at Carrer de la Indústria, 5, nave A, Vilanova i la Geltrú. General mechanics, engine swaps and diagnostics, with a quote upfront.",
+    "ogAlt": "GDO Automoció, car workshop in Vilanova i la Geltrú"
   },
   "brand": {
     "sub": "Car workshop · Vilanova i la Geltrú"
@@ -189,7 +189,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -207,6 +207,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

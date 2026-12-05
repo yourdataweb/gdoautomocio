@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gdoautomocio.vilanovailageltru.info/sitemap.xml
+Sitemap: https://gdo-automocio-taller-mecanico-en-vilanova-i-la-geltru.vilanovailageltru.info/sitemap.xml
